@@ -1,0 +1,14 @@
+/Users/dejny/Webs/Csharp/DreamStory/bin/Debug/net9.0/DreamStory
+/Users/dejny/Webs/Csharp/DreamStory/bin/Debug/net9.0/DreamStory.deps.json
+/Users/dejny/Webs/Csharp/DreamStory/bin/Debug/net9.0/DreamStory.runtimeconfig.json
+/Users/dejny/Webs/Csharp/DreamStory/bin/Debug/net9.0/DreamStory.dll
+/Users/dejny/Webs/Csharp/DreamStory/bin/Debug/net9.0/DreamStory.pdb
+/Users/dejny/Webs/Csharp/DreamStory/obj/Debug/net9.0/DreamStory.GeneratedMSBuildEditorConfig.editorconfig
+/Users/dejny/Webs/Csharp/DreamStory/obj/Debug/net9.0/DreamStory.AssemblyInfoInputs.cache
+/Users/dejny/Webs/Csharp/DreamStory/obj/Debug/net9.0/DreamStory.AssemblyInfo.cs
+/Users/dejny/Webs/Csharp/DreamStory/obj/Debug/net9.0/DreamStory.csproj.CoreCompileInputs.cache
+/Users/dejny/Webs/Csharp/DreamStory/obj/Debug/net9.0/DreamStory.dll
+/Users/dejny/Webs/Csharp/DreamStory/obj/Debug/net9.0/refint/DreamStory.dll
+/Users/dejny/Webs/Csharp/DreamStory/obj/Debug/net9.0/DreamStory.pdb
+/Users/dejny/Webs/Csharp/DreamStory/obj/Debug/net9.0/DreamStory.genruntimeconfig.cache
+/Users/dejny/Webs/Csharp/DreamStory/obj/Debug/net9.0/ref/DreamStory.dll
